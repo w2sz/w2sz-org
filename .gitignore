@@ -201,3 +201,6 @@ __pycache__/
 
 # Windows thumbnail cache files
 Thumbs.db
+
+# Optional startup script for linux with DB secret
+run.sh
