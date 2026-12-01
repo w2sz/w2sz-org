@@ -1,0 +1,2 @@
+export ConnectionStrings__DefaultConnection="Server=127.0.0.1;Database=w2sz.org;User ID=user;Password=password"
+dotnet run
