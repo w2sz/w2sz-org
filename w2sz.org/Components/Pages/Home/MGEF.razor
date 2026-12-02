@@ -1,8 +1,23 @@
 ﻿@page "/mgef"
+@using Markdig
 
 <PageTitle>MGEF</PageTitle>
 
 <LeftBannerHome />
 <div id="page_content">
-
+    @((MarkupString)rendered)
 </div>
+
+@code {
+    private string rendered = default!;
+
+    protected override void OnInitialized() {
+        string markdown = File.ReadAllText("Components/Pages/Posts/posts_markdown/mgef.md");
+
+        MarkdownPipeline pipeline = new MarkdownPipelineBuilder()
+        .UseGenericAttributes()
+        .Build();
+
+        rendered = Markdown.ToHtml(markdown, pipeline);
+    }
+}
