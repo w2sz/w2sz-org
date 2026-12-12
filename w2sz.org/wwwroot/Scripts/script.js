@@ -9,9 +9,10 @@ function fix_left_banner_pos() {
     // If so, disable absolute positioning of footer and let the browser push it to the bottom
     var navibar = document.getElementById("navbar");
     var left_banner = document.getElementById("left_banner_content_lower");
+    var left_banner_upper = document.getElementById("left_navigation_items");
     var page_content = document.getElementById("page_content");
     if (page_content.offsetHeight > (window.innerHeight - navibar.offsetHeight)) {
-        left_banner.style.position = "static";
+        left_banner.style.position = "sticky";
         left_banner.style.paddingLeft = "0";
     }
     // This function goes both ways so it should set it back otherwise
@@ -21,7 +22,7 @@ function fix_left_banner_pos() {
     }
 
     // At a certain height, make the solar data panel disappear
-    if (window.innerHeight <= 860) {
+    if (window.innerHeight-navibar.offsetHeight-left_banner_upper.offsetHeight <= 530) {
         document.getElementById("solar_data").style.display = "none";
     }
     else {
