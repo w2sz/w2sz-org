@@ -20,7 +20,7 @@ namespace w2sz.org.Components.Layout
             }
             catch (Exception e)
             {
-                Console.WriteLine("Unable to call JS onload() method");
+                Console.WriteLine("Unable to call JS onload() method. Reason: " + e.GetType().Name);
             }
         }
     }
