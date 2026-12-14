@@ -34,6 +34,9 @@
     }
 
     private void ModifyPage() {
-        File.WriteAllText("Components/Pages/Posts/posts_markdown/"+SelectedPage+".md", PageMarkdown);
+        if (SelectedPage == "about" || SelectedPage == "mgef")
+        {
+            File.WriteAllText("Components/Pages/Posts/posts_markdown/"+SelectedPage+".md", PageMarkdown);
+        }
     }
 }
