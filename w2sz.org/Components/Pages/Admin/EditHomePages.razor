@@ -14,7 +14,7 @@
     <br>
     <textarea id="page_text_editor" @bind="PageMarkdown"></textarea>
     <br>
-    <input type="submit" value="Submit">
+    <input type="submit" value="submit" @onclick="ModifyPage">
 </div>
 
 @code {
@@ -31,5 +31,9 @@
         {
             PageMarkdown = File.ReadAllText("Components/Pages/Posts/posts_markdown/"+SelectedPage+".md");
         }
+    }
+
+    private void ModifyPage() {
+        File.WriteAllText("Components/Pages/Posts/posts_markdown/"+SelectedPage+".md", PageMarkdown);
     }
 }
