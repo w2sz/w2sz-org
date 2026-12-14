@@ -6,4 +6,30 @@
 <LeftBannerAdmin selectedPage="home" />
 <div id="page_content">
     <h3>Edit Home Pages</h3>
+    <select @bind="SelectedPage" @bind:after="OnSelectionChanged" name="page" id="page_dropdown">
+        <option value="blank">--select--</option>
+        <option value="about">About</option>
+        <option value="mgef">MGEF</option>
+    </select>
+    <br>
+    <textarea id="page_text_editor" @bind="PageMarkdown"></textarea>
+    <br>
+    <input type="submit" value="Submit">
 </div>
+
+@code {
+    private string? SelectedPage { get; set; } = "blank";
+    private string? PageMarkdown { get; set; } = "";
+
+    private void OnSelectionChanged()
+    {
+        if (SelectedPage == "blank")
+        {
+            PageMarkdown = "";
+        }
+        else
+        {
+            PageMarkdown = File.ReadAllText("Components/Pages/Posts/posts_markdown/"+SelectedPage+".md");
+        }
+    }
+}
