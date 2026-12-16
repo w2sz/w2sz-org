@@ -29,7 +29,8 @@ function fix_left_banner_pos() {
     }
 
     // At a certain height, make the solar data panel disappear
-    if (body.offsetHeight-navibar.offsetHeight-left_banner_upper_height <= 530) {
+    if (body.offsetHeight-navibar.offsetHeight-left_banner_upper_height <= 530 ||
+        window.innerHeight-navibar.offsetHeight-left_banner_upper_height <= 530) {
         document.getElementById("solar_data").style.display = "none";
     }
     else {
