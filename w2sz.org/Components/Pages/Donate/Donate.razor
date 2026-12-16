@@ -1,8 +1,24 @@
 ﻿@page "/donate"
+@using Markdig
 
 <PageTitle>Donate</PageTitle>
 
 <LeftBanner />
 <div id="page_content">
-
+    @((MarkupString)rendered)
 </div>
+
+@code {
+    private string rendered = default!;
+
+    protected override void OnInitialized()
+    {
+        string markdown = File.ReadAllText("Components/Pages/Posts/posts_markdown/donate.md");
+
+        MarkdownPipeline pipeline = new MarkdownPipelineBuilder()
+        .UseGenericAttributes()
+        .Build();
+
+        rendered = Markdown.ToHtml(markdown, pipeline);
+    }
+}
