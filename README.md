@@ -8,10 +8,4 @@ This website is currently undergoing a major rewrite, so many features will be m
 This branch is more of an experiment to see if completing the rewrite in Blazor would be worthwhile.
 
 # Planned Features
-- [ ] Home
-  - [ ] Dynamically editable homepage (requires admin dashboard)
-- [ ] Admin account management
-- [ ] Photo gallery
-- [ ] Posts
-- [ ] Projects page (might be very reliant on the posts)
-- [ ] Set site notifications
+See [TODO](TODO.md) for planned features.
