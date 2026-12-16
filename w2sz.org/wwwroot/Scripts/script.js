@@ -11,18 +11,21 @@ function fix_left_banner_pos() {
     var left_banner = document.getElementById("left_banner_content_lower");
     var left_banner_upper = document.getElementById("left_navigation_items");
     var page_content = document.getElementById("page_content");
+    var body = document.getElementsByTagName("body")[0];
     if (page_content.offsetHeight > (window.innerHeight - navibar.offsetHeight)) {
         left_banner.style.position = "sticky";
         left_banner.style.paddingLeft = "0";
+        body.style.height = "fit-content";
     }
     // This function goes both ways so it should set it back otherwise
     else {
         left_banner.style.position = "absolute";
         left_banner.style.paddingLeft = "47.5px";
+        body.style.height = "";
     }
 
     // At a certain height, make the solar data panel disappear
-    if (window.innerHeight-navibar.offsetHeight-left_banner_upper.offsetHeight <= 530) {
+    if (body.offsetHeight-navibar.offsetHeight-left_banner_upper.offsetHeight <= 530) {
         document.getElementById("solar_data").style.display = "none";
     }
     else {
