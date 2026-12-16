@@ -1,8 +1,7 @@
 # Todo
 
 ## Public
-* 1. [ ] Donate
-  * Simple page, just need to migrate for markdown and move from original
+* 1. [x] Donate
 * 2. [ ] Gallery
 * 3. [ ] Posts
   * Will be using the gallery as a backened for the post images
