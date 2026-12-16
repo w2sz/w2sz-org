@@ -10,6 +10,10 @@ function fix_left_banner_pos() {
     var navibar = document.getElementById("navbar");
     var left_banner = document.getElementById("left_banner_content_lower");
     var left_banner_upper = document.getElementById("left_navigation_items");
+    var left_banner_upper_height = 0;
+    if (left_banner_upper != null) {
+        left_banner_upper_height = left_banner_upper.offsetHeight;
+    }
     var page_content = document.getElementById("page_content");
     var body = document.getElementsByTagName("body")[0];
     if (page_content.offsetHeight > (window.innerHeight - navibar.offsetHeight)) {
@@ -25,7 +29,7 @@ function fix_left_banner_pos() {
     }
 
     // At a certain height, make the solar data panel disappear
-    if (body.offsetHeight-navibar.offsetHeight-left_banner_upper.offsetHeight <= 530) {
+    if (body.offsetHeight-navibar.offsetHeight-left_banner_upper_height <= 530) {
         document.getElementById("solar_data").style.display = "none";
     }
     else {
