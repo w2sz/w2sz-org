@@ -12,7 +12,8 @@
 
 ## Private (admin)
 * 1. [ ] Account manager
-* 2. [ ] Edit donate page
+* 2. [x] Edit donate page
 * 3. [ ] Post manager
 * 4. [ ] Gallery/Image manager
 * 5. [ ] Project manager
+* 6. [ ] Dashboard view
