@@ -2,8 +2,10 @@
 
 <PageTitle>@(postTitle)</PageTitle>
 
-<div id="post_content">
-    @((MarkupString)rendered)
+<div id="post">
+    <div id="post_content">
+        @((MarkupString)rendered)
+    </div>
 </div>
 
 @code {
