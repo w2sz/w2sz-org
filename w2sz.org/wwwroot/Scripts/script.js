@@ -16,7 +16,7 @@ function fix_left_banner_pos() {
     }
     var page_content = document.getElementById("page_content");
     var body = document.getElementsByTagName("body")[0];
-    if (page_content.offsetHeight > (window.innerHeight - navibar.offsetHeight)) {
+    if (document.documentElement.scrollHeight > document.documentElement.clientHeight) {
         left_banner.style.position = "sticky";
         left_banner.style.paddingLeft = "0";
         body.style.height = "fit-content";
