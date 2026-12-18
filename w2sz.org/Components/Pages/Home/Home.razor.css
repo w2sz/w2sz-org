@@ -44,6 +44,7 @@
     margin-top: 1.75rem;
     width: 60%;
     min-width: 525px;
+    justify-content: center;
 }
 
 #home_page_content {
