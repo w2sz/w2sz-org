@@ -1,24 +1,7 @@
 ﻿@page "/donate"
-@using Markdig
-
-<PageTitle>Donate</PageTitle>
+@using w2sz.org.Components.Pages.Posts
 
 <LeftBanner />
 <div id="page_content">
-    @((MarkupString)rendered)
+    <Post post="donate" postTitle="Donate" />
 </div>
-
-@code {
-    private string rendered = default!;
-
-    protected override void OnInitialized()
-    {
-        string markdown = File.ReadAllText("Components/Pages/Posts/posts_markdown/donate.md");
-
-        MarkdownPipeline pipeline = new MarkdownPipelineBuilder()
-        .UseGenericAttributes()
-        .Build();
-
-        rendered = Markdown.ToHtml(markdown, pipeline);
-    }
-}
