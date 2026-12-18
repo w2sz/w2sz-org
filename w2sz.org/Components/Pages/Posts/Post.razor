@@ -19,11 +19,6 @@
     protected override void OnInitialized()
     {
         string markdown = File.ReadAllText("Components/Pages/Posts/posts_markdown/" + post + ".md");
-
-        MarkdownPipeline pipeline = new MarkdownPipelineBuilder()
-        .UseGenericAttributes()
-        .Build();
-
-        rendered = Markdown.ToHtml(markdown, pipeline);
+        rendered = Markdown.ToHtml(markdown);
     }
 }

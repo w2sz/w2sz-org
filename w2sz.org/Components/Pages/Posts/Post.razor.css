@@ -9,7 +9,7 @@
     max-width: 1000px;
 }
 
-::deep .post_photo {
+#post_content ::deep img {
     max-width: 550px;
     display: block;
     margin-left: auto;

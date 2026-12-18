@@ -1,7 +1,7 @@
 # About W2SZ
 * **
 
-![Radiophone WHAZ Antenna Setup on the Roof of Sage Laboratory](images/W2SZ_sage_lab.jpeg){.post_photo}
+![Radiophone WHAZ Antenna Setup on the Roof of Sage Laboratory](images/W2SZ_sage_lab.jpeg)
 
 Since 1911, W2SZ has been a place where students enjoy the challenges and satisfaction of Amateur Radio. Whether you would like to build radios, climb towers, send data over the air, bounce signals off the moon, send Morse code overseas, participate in contests, hike up mountains and look for radio signals, or just “hang out” on the repeater in the evenings, this is the club for you.
 
@@ -18,7 +18,7 @@ Read more about [MGEF](/mgef)
 ## History
 Rensselaer’s Amateur Radio Club was founded in 1911 as the Troy Wireless Club. The club moved onto Rensselaer’s campus in 1924 and was re-established by former student member Leonard S. Inskip ‘22 and Harry R. Mimno. In the early years, the club’s main goal was to test the limits of the new technology and make long-distance contacts with foreign stations.
 
-![ARRL Logo](Assets/arrl-affiliated-club-150x150.jpeg){.post_photo}
+![ARRL Logo](Assets/arrl-affiliated-club-150x150.jpeg)
 
 W2SZ became an ARRL Affiliated Club since November 20, 1951, the 33rd in the Eastern New York section and the 3rd school club in the section.
 
