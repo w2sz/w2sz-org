@@ -70,6 +70,8 @@ a {
     border-color: #FFFFFF;
     border-width: 0 0 1px;
     border-style: solid;
+    height: 94.45px;
+    box-sizing: border-box;
 }
 
 #navbar_content {
